@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>เกมพิมพ์คำศัพท์</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>⌨️ เกมพิมพ์คำศัพท์</h1>
+
+        <div class="top-info">
+            <div class="info-box">⏱️ เวลา: <span id="timeLeft">60</span> วินาที</div>
+            <div class="info-box">🏆 คะแนน: <span id="score">0</span></div>
+            <div class="info-box">📈 ระดับ: <span id="level">ง่าย</span></div>
+        </div>
+
+        <div class="word-display" id="wordDisplay">กดเริ่มเกม</div>
+        <input type="text" id="userInput" placeholder="พิมพ์คำศัพท์ที่นี่..." autocomplete="off" disabled>
+        
+        <div class="btn-group">
+            <button id="startBtn" onclick="startGame()">เริ่มเกม</button>
+            <button onclick="resetGame()">รีเซ็ต</button>
+        </div>
+
+        <p id="message" class="msg"></p>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
